@@ -37,7 +37,7 @@
             name: "Sohan Rout",
             role: "Technical Lead",
             img: "assets/img/organizer_sohan.png",
-            socials: { linkedin: "#", twitter: "#", github: "#", instagram: "#" },
+            socials: { linkedin: " https://www.linkedin.com/in/sohan-rout/", twitter: " https://x.com/SohanRout06", github: " https://github.com/Sohan-Rout"},
             about: "Mobile developer who leads Android and Flutter initiatives at GDG on Campus. Sohan designs the technical curriculum for app-building workshops and keeps the team's projects shipping on schedule.",
             skills: ["Kotlin", "Flutter", "Firebase", "Jetpack Compose", "API Design"],
             achievements: [
@@ -69,12 +69,12 @@
             name: "Ankit Yadav",
             role: "Technical Volunteer",
             img: "assets/img/organizer_ankit.png",
-            socials: { linkedin: "#", twitter: "#", github: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/ankit-yadav-60b4aa331/", twitter: "https://x.com/Workwithan28579", github: "https://github.com/ankit230506", instagram: "https://www.instagram.com/ankit_007_.y?igsh=MXYzdDI0cGZ3d3Vydw==" },
             about: "Data and machine learning enthusiast supporting the club's technical workshops. Ankit has been building small ML demos to help first-year students see practical applications of the concepts they're learning.",
             skills: ["Python", "Pandas", "scikit-learn", "Data Visualization", "Jupyter"],
             achievements: [
                 { title: "ML Demo Builder", desc: "Built three beginner-friendly ML notebooks for workshops" },
-                {  title: "Kaggle Contributor", desc: "Top 15% finish in a campus-wide data challenge" }
+                {  title: "--", desc: "--" }
             ],
             activity: [
                 {  title: "Notebook Published", time: "1 week ago", desc: "Shared a beginner notebook on classification models." },
@@ -101,7 +101,7 @@
             name: "Megha Yadav",
             role: "Social & Outreach Team Lead",
             img: "assets/img/organizer_megha.png",
-            socials: { linkedin: "#", twitter: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/jehmegh/", Github:"https://github.com/meghayay"},
             about: "Leads the social media strategy and community outreach for GDG on Campus. Megha plans the content calendar, coordinates announcements across platforms, and works to keep students excited about upcoming events.",
             skills: ["Social Media Strategy", "Instagram Marketing", "Copywriting", "Analytics", "Team Coordination"],
             achievements: [
@@ -117,7 +117,7 @@
             name: "Ariyan Pal",
             role: "Social & Outreach Team Lead",
             img: "assets/img/organizer_ariyan.png",
-            socials: { linkedin: "#", twitter: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/ariyan-pal/",Github: "https://github.com/AriyanPal08", instagram: " https://www.instagram.com/__a__maniac__?igsh=MXBscWJnNGRzemx6cw==" },
             about: "Handles partnerships and external outreach for the club. Ariyan builds relationships with sponsors and nearby tech communities, and is usually the first point of contact for cross-college collaborations.",
             skills: ["Partnership Building", "Public Relations", "Negotiation", "Email Outreach", "Event Planning"],
             achievements: [
@@ -133,7 +133,7 @@
             name: "Savita Kumari",
             role: "Social & Outreach Volunteer",
             img: "assets/img/organizer_savita.png",
-            socials: { linkedin: "#", twitter: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/savisavi", Github:" https://github.com/savitaa.0712" },
             about: "Supports event-day logistics and community engagement. Savita is often the friendly face greeting attendees and making sure every session runs on time.",
             skills: ["Event Coordination", "Community Engagement", "Volunteer Management", "Scheduling"],
             achievements: [
@@ -149,7 +149,7 @@
             name: "Kartikey",
             role: "Social & Outreach Volunteer",
             img: "assets/img/organizer_kartikey.png",
-            socials: { linkedin: "#", twitter: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/kartikey-5a063a313", Github:"https://github.com/kartikey-0326" },
             about: "Writes and curates content for the club's outreach channels. Kartikey enjoys turning event recaps into engaging posts that highlight what attendees learned.",
             skills: ["Content Writing", "Copyediting", "Storytelling", "Social Listening"],
             achievements: [
@@ -165,7 +165,7 @@
             name: "Sushant Jha",
             role: "Socials & Outreach Volunteer",
             img: "assets/img/organizer_sushant.png",
-            socials: { linkedin: "#", twitter: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/sushant-jha-4aa7541bb?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"},
             about: "Covers events through photography and short-form video. Sushant captures the energy of workshops and hackathons so the club can share it across social platforms.",
             skills: ["Event Photography", "Video Editing", "Reels/Shorts", "Lightroom"],
             achievements: [
@@ -197,7 +197,7 @@
             name: "Manav Tuli",
             role: "PR & Graphics Team Lead",
             img: "assets/img/organizer_manav.png",
-            socials: { linkedin: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/manav-tuli-422322326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app", instagram: " https://www.instagram.com/_manav.mt_?igsh=N3ZyaWkwZThncmd1","Github": "https://github.com/manavtulimt", twitter: "https://x.com/Manav07747923" },
             about: "Leads video and motion design for the club, turning event footage into polished aftermovies and promo content that capture attention before and after every event.",
             skills: ["Premiere Pro", "After Effects", "Motion Graphics", "Color Grading", "Storyboarding"],
             achievements: [
@@ -245,7 +245,7 @@
             name: "Aryan Rajput",
             role: "Graphics & PR Volunteer",
             img: "assets/img/organizer_aryan.png",
-            socials: { linkedin: "#", instagram: "#" },
+            socials: { linkedin: "https://www.linkedin.com/in/aryan-kumar-rajput-13b308343?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app", instagram: "https://www.instagram.com/aryan22.13?igsh=MTBuYTB2N2lmdTFxNQ==&utm_source=ig_contact_invite" , Github:"https://github.com/aryank2212", twitter:"https://x.com/aryan22_12?s=21" },
             about: "Creates the day-to-day social media graphics that keep the club's feed active — countdowns, quote cards, and quick announcement templates.",
             skills: ["Canva", "Social Graphics", "Template Design", "Quick Turnaround Design"],
             achievements: [
